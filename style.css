@@ -1,0 +1,19 @@
+body {
+
+    font-family: Arial, Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient( to left, #28b487, #feb47b);
+    margin: 0;
+    height: 100vh;
+}
+
+.clock {
+    font-size: 150px;
+    padding: 18px;
+    background-color: #fff;
+    border-radius: 19px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    color: #525252;
+}
